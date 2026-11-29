@@ -1,0 +1,47 @@
+
+[
+  {
+    "order_id": "ORD1001",
+    "customer_id": "CUST001",
+    "product_id": "P1001",
+    "product_name": "Dell Inspiron 15 Laptop",
+    "quantity": 1,
+    "order_date": "2026-11-20",
+    "order_status": "Shipped",
+    "tracking_id": "TRK5001",
+    "estimated_delivery": "2026-11-30"
+  },
+  {
+    "order_id": "ORD1002",
+    "customer_id": "CUST002",
+    "product_id": "P1003",
+    "product_name": "Samsung Galaxy S25",
+    "quantity": 1,
+    "order_date": "2026-11-22",
+    "order_status": "Processing",
+    "tracking_id": null,
+    "estimated_delivery": "2026-12-02"
+  },
+  {
+    "order_id": "ORD1003",
+    "customer_id": "CUST001",
+    "product_id": "P1005",
+    "product_name": "Sony Wireless Headphones",
+    "quantity": 2,
+    "order_date": "2026-11-18",
+    "order_status": "Delivered",
+    "tracking_id": "TRK5003",
+    "estimated_delivery": "2026-11-24"
+  },
+  {
+    "order_id": "ORD1004",
+    "customer_id": "CUST003",
+    "product_id": "P1002",
+    "product_name": "HP Pavilion Laptop",
+    "quantity": 1,
+    "order_date": "2026-11-23",
+    "order_status": "Cancelled",
+    "tracking_id": null,
+    "estimated_delivery": null
+  }
+]

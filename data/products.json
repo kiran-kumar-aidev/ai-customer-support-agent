@@ -1,0 +1,71 @@
+
+[
+  {
+    "product_id": "P1001",
+    "product_name": "Dell Inspiron 15 Laptop",
+    "category": "Laptop",
+    "price": 55000,
+    "description": "Dell Inspiron 15 laptop suitable for students and professionals.",
+    "specifications": {
+      "processor": "Intel Core i5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "15.6 inch"
+    },
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P1002",
+    "product_name": "HP Pavilion Laptop",
+    "category": "Laptop",
+    "price": 65000,
+    "description": "HP Pavilion laptop designed for productivity and everyday computing.",
+    "specifications": {
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "display": "15.6 inch"
+    },
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P1003",
+    "product_name": "Samsung Galaxy S25",
+    "category": "Smartphone",
+    "price": 79999,
+    "description": "Samsung smartphone with a high-resolution camera and premium display.",
+    "specifications": {
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "50MP",
+      "battery": "4000mAh"
+    },
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P1004",
+    "product_name": "Apple iPhone 16",
+    "category": "Smartphone",
+    "price": 69999,
+    "description": "Apple smartphone with an advanced camera system and powerful processor.",
+    "specifications": {
+      "storage": "128GB",
+      "camera": "48MP",
+      "display": "6.1 inch"
+    },
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P1005",
+    "product_name": "Sony Wireless Headphones",
+    "category": "Accessories",
+    "price": 5999,
+    "description": "Wireless headphones with active noise cancellation and long battery life.",
+    "specifications": {
+      "connectivity": "Bluetooth",
+      "noise_cancellation": "Active",
+      "battery": "30 hours"
+    },
+    "warranty": "1 year"
+  }
+]

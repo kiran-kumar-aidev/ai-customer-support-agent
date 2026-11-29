@@ -1,0 +1,52 @@
+
+[
+  {
+    "faq_id": "FAQ001",
+    "category": "Delivery",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery usually takes 3 to 5 business days. Express delivery usually takes 1 to 2 business days.",
+    "keywords": ["delivery", "shipping", "arrival"]
+  },
+  {
+    "faq_id": "FAQ002",
+    "category": "Returns",
+    "question": "What is the return policy?",
+    "answer": "Products can be returned within 10 days of delivery if they are unused and in their original packaging. Certain products may have different return conditions.",
+    "keywords": ["return", "exchange", "send back"]
+  },
+  {
+    "faq_id": "FAQ003",
+    "category": "Refunds",
+    "question": "How long does a refund take?",
+    "answer": "Once a return is approved, refunds are generally processed within 5 to 7 business days. The time taken for the amount to appear depends on the payment provider.",
+    "keywords": ["refund", "money back", "payment reversal"]
+  },
+  {
+    "faq_id": "FAQ004",
+    "category": "Cancellation",
+    "question": "Can I cancel my order?",
+    "answer": "Orders can be cancelled before they are shipped. Once an order has been shipped, cancellation may not be available.",
+    "keywords": ["cancel", "cancellation", "stop order"]
+  },
+  {
+    "faq_id": "FAQ005",
+    "category": "Payments",
+    "question": "What payment methods are supported?",
+    "answer": "ShopEasy supports UPI, credit cards, debit cards, net banking and cash on delivery for eligible orders.",
+    "keywords": ["payment", "upi", "card", "cash"]
+  },
+  {
+    "faq_id": "FAQ006",
+    "category": "Warranty",
+    "question": "How does product warranty work?",
+    "answer": "Most electronic products include a one-year manufacturer warranty. Warranty claims are subject to the manufacturer's terms and conditions.",
+    "keywords": ["warranty", "repair", "replacement"]
+  },
+  {
+    "faq_id": "FAQ007",
+    "category": "Damaged Products",
+    "question": "What should I do if I receive a damaged product?",
+    "answer": "Customers should report damaged products within 48 hours of delivery and provide photographs of the damaged item and packaging. The support team will review the complaint.",
+    "keywords": ["damaged", "broken", "defective"]
+  }
+]
