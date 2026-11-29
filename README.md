@@ -113,7 +113,7 @@ ai-customer-support-agent/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/kiran-kumar-aidev/ai-customer-support-agent
 cd ai-customer-support-agent
 ```
 
